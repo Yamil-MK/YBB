@@ -157,8 +157,103 @@
         </section>
 
       </div>
-    </div>
 
+      <!-- Columna Lateral (Educación, Habilidades, Idiomas) -->
+      <aside class="side-column">
+        
+        <!-- Educación -->
+        <section class="card">
+          <div class="section-header">
+            <span class="section-icon">🎓</span>
+            <h3>Educación</h3>
+          </div>
+          <div class="edu-item">
+            <h4>Ingeniería en Desarrollo y Gestión de Software / TSU</h4>
+            <p class="institution">Universidad Tecnológica de Xicotepec de Juárez</p>
+            <span class="date-text">2025 – 2029</span>
+          </div>
+          <div class="edu-item">
+            <h4>Diplomado en Arquitectura Cloud y Desarrollo Full Stack</h4>
+            <p class="institution">Universidad Tecnológica de Xicotepec de Juárez</p>
+            <span class="date-text">2029</span>
+          </div>
+        </section>
+
+        <!-- Habilidades Técnicas -->
+        <section class="card">
+          <div class="section-header">
+            <span class="section-icon">⚡</span>
+            <h3>Habilidades</h3>
+          </div>
+          
+          <div class="skill-group">
+            <p class="skill-label">Lenguajes de Programación</p>
+            <div class="skills-wrap">
+              <span class="skill-chip">JavaScript / TypeScript</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">Java</span>
+              <span class="skill-chip">C#</span>
+              <span class="skill-chip">Dart</span>
+              <span class="skill-chip">PHP</span>
+              <span class="skill-chip">SQL</span>
+              <span class="skill-chip">HTML5 / CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <p class="skill-label">IDEs y Entornos de Desarrollo</p>
+            <div class="skills-wrap">
+              <span class="skill-chip">Visual Studio Code</span>
+              <span class="skill-chip">IntelliJ IDEA</span>
+              <span class="skill-chip">Android Studio</span>
+              <span class="skill-chip">Visual Studio</span>
+              <span class="skill-chip">PyCharm</span>
+              <span class="skill-chip">Git / GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <p class="skill-label">Competencias Profesionales</p>
+            <div class="skills-wrap">
+              <span class="skill-chip soft">Arquitectura Limpia</span>
+              <span class="skill-chip soft">Metodologías Ágiles (Scrum)</span>
+              <span class="skill-chip soft">Resolución de Problemas</span>
+              <span class="skill-chip soft">Trabajo Colaborativo</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Idiomas -->
+        <section class="card">
+          <div class="section-header">
+            <span class="section-icon">🌎</span>
+            <h3>Idiomas</h3>
+          </div>
+          <div class="lang-list">
+            <div class="lang-item">
+              <span class="lang-name">Español</span>
+              <span class="lang-level">Nativo</span>
+            </div>
+            <div class="lang-item">
+              <span class="lang-name">Inglés</span>
+              <span class="lang-level">B2 Intermedio-Alto (Técnico)</span>
+            </div>
+          </div>
+        </section>
+
+      </aside>
+    </div>
   </main>
+
+  <script>
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlElement = document.documentElement;
+
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = htmlElement.getAttribute('data-theme');
+      const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+      htmlElement.setAttribute('data-theme', newTheme);
+    });
+  </script>
 </body>
 </html>
