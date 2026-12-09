@@ -9,79 +9,126 @@
 </head>
 
 <body>
-    <main>
-        <header>
-            <div>
-                <h1>Juan Yamil Francisco Capultitla</h1>
-                <p class="puesto">Desarrollador Web</p>
+    <div class="cv-wrapper">
+        <!-- BARRA LATERAL IZQUIERDA -->
+        <aside class="sidebar">
+            <div class="perfil-header">
+                <div class="avatar">JY</div>
+                <h1>Juan Yamil<br><span>Francisco Capultitla</span></h1>
+                <p class="rol">Desarrollador Web</p>
             </div>
-            <div class="contacto">
-                <p>Ciudad: Huauchinango Puebla</p>
-                <p><a href="250633@utxicotepec.edu.mx">250633@utxicotepec.edu.mx</a></p>
-                <p>Telefono: +52 5548458808</p>
-                <p><a href="https://linkedin.com" target="_blank">LinkedIn</a> | <a href="https://github.com" target="_blank">GitHub</a></p>
-            </div>
-        </header>
 
-        <section>
-            <h2>Perfil profesional</h2>
-            <p>
-                Profesional con 2 años de experiencia en programación. Especializado en HTML y JavaScript, con 
-                enfoque en resolver problemas de forma eficiente y aportar valor al equipo.
-            </p>
-        </section>
-
-        <section>
-            <h2>Experiencia Laboral</h2>
-
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-titulo">Desarrollador en paginas web</span>
-                    <span class="item-fecha">Sep 2024 – Actualidad</span>
-                </div>
-                <div class="item-empresa">Wix • Ciudad de Mexico</div>
-                <ul class="detalles">
-                    <li>Logro en poder dar mejores ideas y propuestas de diseño.</li>
-                    <li>Mejora de procesos de optimizaron para costos</li>
+            <div class="sidebar-bloque">
+                <h3>Contacto</h3>
+                <ul class="lista-contacto">
+                    <li><span>📍</span> Huauchinango, Puebla</li>
+                    <li><span>✉️</span> <a href="mailto:250633@utxicotepec.edu.mx">250633@utxicotepec.edu.mx</a></li>
+                    <li><span>📱</span> +52 55 4845 8808</li>
+                    <li><span>💼</span> <a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+                    <li><span>💻</span> <a href="https://github.com" target="_blank">GitHub</a></li>
                 </ul>
             </div>
 
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-titulo">Hostiner</span>
-                    <span class="item-fecha">Mar 2022 – Dic 2023</span>
+            <div class="sidebar-bloque">
+                <h3>Habilidades Clave</h3>
+                <div class="tags-grid">
+                    <span class="tag">HTML</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Trabajo colaborativo</span>
+                    <span class="tag">Proponer ideas</span>
+                    <span class="tag">Trabajo en equipo</span>
+                    <span class="tag">Gestión de proyectos</span>
                 </div>
-                <div class="item-empresa">Bixing • Estados Unidos</div>
-                <ul class="detalles">
-                    <li>Creacion de paginas con conexion a servidores</li>
-                    <li>Colaboración con empresas grandes como Google</li>
-                </ul>
             </div>
-        </section>
 
-        <!-- EDUCACIÓN -->
-        <section>
-            <h2>Educación</h2>
-            <div class="item">
-                <div class="item-header">
-                    <span class="item-titulo">Ingeniería en Desarrollador Multiplataforma</span>
-                    <span class="item-fecha">2025 – 2029</span>
+            <div class="sidebar-bloque">
+                <h3>Idiomas</h3>
+                <div class="idioma-item">
+                    <div class="idioma-info">
+                        <span>Español</span>
+                        <small>Nativo</small>
+                    </div>
+                    <div class="barra-nivel">
+                        <div class="progreso" style="width: 100%;"></div>
+                    </div>
                 </div>
-                <div class="item-empresa">Universidad Tecnologica de Xicotepec de Juarez</div>
+                <div class="idioma-item">
+                    <div class="idioma-info">
+                        <span>Inglés</span>
+                        <small>Intermedio (B2)</small>
+                    </div>
+                    <div class="barra-nivel">
+                        <div class="progreso" style="width: 75%;"></div>
+                    </div>
+                </div>
             </div>
-        </section>
+        </aside>
 
-        <!-- HABILIDADES -->
-        <section>
-            <h2>Habilidades</h2>
-            <div class="habilidades">
-                <span class="etiqueta">Trabajo colaborativo</span>
-                <span class="etiqueta">Proponer ideas</span>
-                <span class="etiqueta">Trabajo en equipo</span>
-                <span class="etiqueta">Inglés Intermedio (B2)</span>
-                <span class="etiqueta">Gestión de proyectos</span>
-            </div>
-        </section>
-    </main>
+        <!-- CONTENIDO PRINCIPAL DERECHO -->
+        <main class="contenido-principal">
+            <section class="seccion">
+                <h2>Perfil Profesional</h2>
+                <p class="resumen">
+                    Profesional con 2 años de experiencia en programación. Especializado en HTML y JavaScript, con
+                    enfoque en resolver problemas de forma eficiente y aportar valor al equipo.
+                </p>
+            </section>
+
+            <section class="seccion">
+                <h2>Experiencia Laboral</h2>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-marcador"></div>
+                        <div class="timeline-cabecera">
+                            <div>
+                                <h3>Desarrollador de Páginas Web</h3>
+                                <p class="empresa">Wix • Ciudad de México</p>
+                            </div>
+                            <span class="fecha">Sep 2024 — Actualidad</span>
+                        </div>
+                        <ul class="logros">
+                            <li>Aportación de ideas estratégicas y propuestas de diseño web enfocadas en la experiencia
+                                de usuario.</li>
+                            <li>Mejora y optimización de procesos internos para la reducción de costos operativos.</li>
+                        </ul>
+                    </article>
+
+                    <article class="timeline-item">
+                        <div class="timeline-marcador"></div>
+                        <div class="timeline-cabecera">
+                            <div>
+                                <h3>Hostiner</h3>
+                                <p class="empresa">Bixing • Estados Unidos</p>
+                            </div>
+                            <span class="fecha">Mar 2022 — Dic 2023</span>
+                        </div>
+                        <ul class="logros">
+                            <li>Creación y despliegue de páginas web con conexión directa a servidores.</li>
+                            <li>Colaboración en proyectos vinculados con empresas de gran escala como Google.</li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <section class="seccion">
+                <h2>Educación</h2>
+
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-marcador"></div>
+                        <div class="timeline-cabecera">
+                            <div>
+                                <h3>Ingeniería en Desarrollo y Gestión de Software Multiplataforma</h3>
+                                <p class="empresa">Universidad Tecnológica de Xicotepec de Juárez</p>
+                            </div>
+                            <span class="fecha">2025 — 2029</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
 </body>
+
 </html>
