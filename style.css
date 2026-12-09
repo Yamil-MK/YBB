@@ -1,0 +1,130 @@
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    padding: 2rem 1rem;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--color-tarjeta);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Encabezado */
+header {
+    border-bottom: 2px solid var(--color-fondo);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: var(--color-texto);
+}
+
+header .puesto {
+    font-size: 1.2rem;
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.contacto {
+    font-size: 0.9rem;
+    color: var(--color-secundario);
+    text-align: right;
+}
+
+.contacto a {
+    color: var(--color-primario);
+    text-decoration: none;
+}
+
+.contacto a:hover {
+    text-decoration: underline;
+}
+
+/* Secciones */
+section {
+    margin-bottom: 1.8rem;
+}
+
+h2 {
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-primario);
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+/* Experiencia y Educación */
+.item {
+    margin-bottom: 1.2rem;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+}
+
+.item-titulo {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.item-fecha {
+    font-size: 0.85rem;
+    color: var(--color-secundario);
+    background: var(--color-fondo);
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+}
+
+.item-empresa {
+    color: var(--color-secundario);
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+ul.detalles {
+    margin-left: 1.2rem;
+    color: var(--color-secundario);
+    font-size: 0.95rem;
+}
+
+/* Habilidades */
+.habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.etiqueta {
+    background-color: #eff6ff;
+    color: var(--color-primario);
+    padding: 0.35rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
